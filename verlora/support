@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verlora — Destek</title>
+<style>
+  :root { --green:#3B6D11; --ink:#1F2937; --muted:#6B7280; --line:#E5E7EB; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px 20px 64px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         line-height:1.65; color:var(--ink); background:#fff; }
+  .wrap { max-width:720px; margin:0 auto; }
+  h1 { font-size:28px; margin:0 0 6px; color:var(--green); }
+  .sub { color:var(--muted); font-size:14px; margin:0 0 32px; }
+  h2 { font-size:19px; margin:36px 0 10px; color:var(--green); }
+  h3 { font-size:16px; margin:22px 0 6px; }
+  p, li { font-size:15px; }
+  ul { padding-left:22px; }
+  li { margin-bottom:7px; }
+  .box { background:#F4F8EE; border-left:4px solid var(--green); padding:16px 18px; border-radius:8px; margin:24px 0; }
+  .box p { margin:0; font-size:15px; }
+  a { color:var(--green); }
+  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Destek</h1>
+<p class="sub">Verlora · Karbon ayak izi takibi</p>
+
+<div class="box">
+  <p><strong>Bize ulaşın:</strong> <a href="mailto:mrbrcmrbrc@gmail.com">mrbrcmrbrc@gmail.com</a><br>
+  Sorularınızı, hata bildirimlerinizi ve önerilerinizi bekliyoruz. Genellikle birkaç iş günü içinde yanıt veriyoruz.</p>
+</div>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Verlora ne yapar?</h3>
+<p>
+  Elektrik, su, doğalgaz, yakıt, ulaşım ve atık gibi kategorilerde tüketiminizi kaydederek karbon ayak izinizi hesaplar. Sonuçları ISO 14064-1 metodolojisine uygun PDF ve Excel raporları olarak dışa aktarabilirsiniz. Hem bireysel hem kurumsal kullanıma uygundur.
+</p>
+
+<h3>Verilerim güvende mi?</h3>
+<p>
+  Evet. Verlora'nın sunucusu yoktur; girdiğiniz tüm bilgiler yalnızca cihazınızda kalır. Hiçbir veri internete gönderilmez. Ayrıntılar için <a href="privacy.html">Gizlilik Politikası</a>.
+</p>
+
+<h3>Akıllı tarama nasıl çalışır?</h3>
+<p>
+  Fatura fotoğrafını çekersiniz, uygulama tüketim miktarı, tarih ve tutar gibi bilgileri otomatik okur. Okuma işlemi tamamen cihazınızda yapılır. Türkiye, Almanya, Fransa, İtalya, İspanya, İngiltere ve ABD faturalarını destekler.
+</p>
+
+<h3>Faturamı okuyamıyor, ne yapmalıyım?</h3>
+<p>Şunları deneyin:</p>
+<ul>
+  <li>Fotoğrafı iyi ışıkta, gölgesiz ve düz açıdan çekin</li>
+  <li>Tüm fatura kadraja girsin, kenarlar kesilmesin</li>
+  <li>Doğru kategoriyi seçtiğinizden emin olun (elektrik faturası için elektrik kategorisi)</li>
+  <li>Okunamıyorsa bilgileri elle girebilirsiniz — sonuç aynı olur</li>
+</ul>
+<p>Faturanız hâlâ okunmuyorsa bize yazın, hangi ülke ve sağlayıcı olduğunu belirtin.</p>
+
+<h3>Ücretsiz olarak neler yapabilirim?</h3>
+<ul>
+  <li>Sınırsız fatura kaydı ve karbon hesaplama</li>
+  <li>Tüm analiz ekranları, grafikler ve öneriler</li>
+  <li>Ayda 3 akıllı tarama</li>
+  <li>Ayda 3 rapor (her raporda en fazla 3 fatura, "Ücretsiz Sürüm" işaretiyle)</li>
+</ul>
+<p>Bu haklar her ayın 1'inde yenilenir.</p>
+
+<h3>Abonelikler arasındaki fark nedir?</h3>
+<ul>
+  <li><strong>Verlora Pro</strong> — Sınırsız akıllı tarama ve sınırsız rapor, fatura sınırı yok, filigran yok</li>
+  <li><strong>Verlora Plus</strong> — Sınırsız rapor, fatura sınırı yok, filigran yok; akıllı tarama ücretsiz haklarla devam eder</li>
+</ul>
+
+<h3>Aboneliğimi nasıl iptal ederim?</h3>
+<p>
+  iPhone'unuzda <strong>Ayarlar → [Adınız] → Abonelikler</strong> yolunu izleyerek iptal edebilirsiniz. İptal sonrası abonelik dönem sonuna kadar aktif kalır. Kayıtlı faturalarınız silinmez; yalnızca yeni tarama ve rapor üretimi ücretsiz sınırlara döner.
+</p>
+
+<h3>Telefon değiştirdim, aboneliğim gitti mi?</h3>
+<p>
+  Hayır. Uygulama içindeki <strong>Satın Alımları Geri Yükle</strong> seçeneğini kullanın — Ayarlar bölümünde veya abonelik ekranında bulabilirsiniz. Aynı Apple hesabıyla giriş yapmış olmanız yeterlidir.
+</p>
+
+<h3>Emisyon faktörleri nereden geliyor?</h3>
+<p>
+  DEFRA (UK Open Government Licence), IPCC AR4, CNMC ve Carbon Footprint Ltd kaynaklarından. Elektrik faktörü seçtiğiniz bölgeye göre değişir; diğer kategorilerde uluslararası standart değerler kullanılır.
+</p>
+
+<h3>Raporlarım denetim için geçerli mi?</h3>
+<p>
+  Verlora raporları ISO 14064-1 <em>metodolojisine uygun</em> olarak hazırlanır, ancak bağımsız doğrulama veya denetim (ISO 14064-3) içermez. Resmî bir denetim süreci için yetkili bir kuruluşla çalışmanız gerekir.
+</p>
+
+<h3>Hangi cihazlarda çalışır?</h3>
+<p>iPhone, iOS 16 ve üzeri.</p>
+
+<footer>
+  <a href="privacy.html">Gizlilik Politikası</a><br><br>
+  Verlora · ISO 14064-1 metodolojisine uygun karbon ayak izi takibi.<br>
+  Bu uygulama bağımsız doğrulama veya denetim hizmeti sunmaz.
+</footer>
+
+</div>
+</body>
+</html>
