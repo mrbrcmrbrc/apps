@@ -6,57 +6,43 @@
 <title>Verlora — Destek</title>
 <style>
   :root{
-    --emerald:#0A3C26;
-    --emerald-light:#145A3A;
-    --emerald-muted:#1E6B48;
-    --mint:#34D399;
-    --splash:#043620;
-    --sage-bg:#F4F7F5;
-    --sage-muted:#E8EDEA;
-    --ink:#1A1F1C;
-    --ink-muted:#5C6560;
-    --ink-soft:#8A9490;
+    --emerald:#0A3C26; --emerald-light:#145A3A; --emerald-muted:#1E6B48;
+    --mint:#34D399; --splash:#043620;
+    --sage-bg:#F4F7F5; --sage-muted:#E8EDEA;
+    --ink:#1A1F1C; --ink-muted:#5C6560;
   }
   *{box-sizing:border-box;}
-  body{
-    margin:0;padding:0;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-    line-height:1.65;color:var(--ink);
-    background-color:var(--sage-bg);
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='210'%3E%3Ctext x='160' y='110' font-family='-apple-system,Helvetica,sans-serif' font-size='30' font-weight='600' fill='%230A3C26' fill-opacity='0.05' text-anchor='middle' transform='rotate(-24 160 110)'%3EVerlora%3C/text%3E%3C/svg%3E");
-  }
-  .band{
-    background:linear-gradient(135deg,var(--splash) 0%,var(--emerald) 55%,var(--emerald-light) 100%);
-    padding:24px 20px;
-  }
+  body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+       line-height:1.65;color:var(--ink);background-color:var(--sage-bg);
+       background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='210'%3E%3Ctext x='160' y='110' font-family='-apple-system,Helvetica,sans-serif' font-size='30' font-weight='600' fill='%230A3C26' fill-opacity='0.05' text-anchor='middle' transform='rotate(-24 160 110)'%3EVerlora%3C/text%3E%3C/svg%3E");}
+  .band{background:linear-gradient(135deg,var(--splash) 0%,var(--emerald) 55%,var(--emerald-light) 100%);padding:24px 20px;}
   .band-inner{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:12px;}
   .logo{height:34px;width:auto;flex-shrink:0;}
-  .wordmark{font-size:21px;font-weight:600;color:#fff;letter-spacing:-0.2px;}
   .brand-text{display:flex;flex-direction:column;line-height:1.2;}
+  .wordmark{font-size:21px;font-weight:600;color:#fff;letter-spacing:-0.2px;}
   .slogan{font-size:12px;color:var(--mint);letter-spacing:0.2px;margin-top:2px;}
-  .tag{margin-left:auto;font-size:12px;color:var(--mint);}
+  .langs{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;}
+  .langs a{font-size:11px;color:rgba(255,255,255,0.6);text-decoration:none;padding:3px 6px;border-radius:5px;}
+  .langs a:hover{color:#fff;background:rgba(255,255,255,0.12);}
+  .langs a.on{color:var(--splash);background:var(--mint);font-weight:600;}
   .page{max-width:760px;margin:0 auto;padding:28px 20px 56px;}
-  .card{
-    background:#fff;border:1px solid var(--sage-muted);border-radius:16px;
-    padding:34px 32px;box-shadow:0 2px 8px rgba(10,60,38,0.06);
-  }
+  .card{background:#fff;border:1px solid var(--sage-muted);border-radius:16px;padding:34px 32px;
+        box-shadow:0 2px 8px rgba(10,60,38,0.06);}
   h1{font-size:27px;margin:0 0 6px;color:var(--emerald);}
   .sub{color:var(--ink-muted);font-size:14px;margin:0 0 30px;}
   h2{font-size:18px;margin:34px 0 10px;color:var(--emerald);}
   h3{font-size:16px;margin:22px 0 6px;color:var(--ink);}
   p,li{font-size:15px;}
-  ul{padding-left:22px;}
-  li{margin-bottom:7px;}
-  .box{
-    background:var(--sage-bg);border-left:4px solid var(--emerald-muted);
-    padding:16px 18px;border-radius:8px;margin:22px 0;
-  }
+  ul{padding-left:22px;} li{margin-bottom:7px;}
+  .box{background:var(--sage-bg);border-left:4px solid var(--emerald-muted);padding:16px 18px;border-radius:8px;margin:22px 0;}
   .box p{margin:0;}
-  a{color:var(--emerald-muted);}
-  a:hover{color:var(--emerald);}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px;}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--sage-muted);vertical-align:top;}
+  th{color:var(--ink-muted);font-weight:600;font-size:13px;}
+  a{color:var(--emerald-muted);} a:hover{color:var(--emerald);}
   footer{margin-top:24px;text-align:center;color:var(--ink-muted);font-size:13px;line-height:1.6;}
   footer a{margin:0 8px;font-weight:500;}
-  @media (max-width:600px){.card{padding:26px 20px;border-radius:14px;}h1{font-size:24px;}.tag{display:none;}}
+  @media (max-width:600px){.card{padding:26px 20px;border-radius:14px;}h1{font-size:24px;}.langs{display:none;}}
 </style>
 </head>
 <body>
@@ -68,6 +54,7 @@
       <span class="wordmark">Verlora</span>
       <span class="slogan">Sürdürülebilir Gelecek İçin</span>
     </div>
+    <nav class="langs"><a href="support.html" class="on">TR</a><a href="support-en.html">EN</a><a href="support-de.html">DE</a><a href="support-fr.html">FR</a><a href="support-it.html">IT</a><a href="support-es.html">ES</a></nav>
   </div>
 </div>
 
@@ -85,26 +72,20 @@
 <h2>Sık Sorulan Sorular</h2>
 
 <h3>Verlora ne yapar?</h3>
-<p>
-  Elektrik, su, doğalgaz, yakıt, ulaşım ve atık gibi kategorilerde tüketiminizi kaydederek karbon ayak izinizi hesaplar. Sonuçları ISO 14064-1 metodolojisine uygun PDF ve Excel raporları olarak dışa aktarabilirsiniz. Hem bireysel hem kurumsal kullanıma uygundur.
-</p>
+<p>Elektrik, su, doğalgaz, yakıt, ulaşım ve atık gibi kategorilerde tüketiminizi kaydederek karbon ayak izinizi hesaplar. Sonuçları ISO 14064-1 metodolojisine uygun PDF ve Excel raporları olarak dışa aktarabilirsiniz. Hem bireysel hem kurumsal kullanıma uygundur.</p>
 
 <h3>Verilerim güvende mi?</h3>
-<p>
-  Evet. Verlora'nın sunucusu yoktur; girdiğiniz tüm bilgiler yalnızca cihazınızda kalır. Hiçbir veri internete gönderilmez. Ayrıntılar için <a href="privacy.html">Gizlilik Politikası</a>.
-</p>
+<p>Evet. Verlora'nın sunucusu yoktur; girdiğiniz tüm bilgiler yalnızca cihazınızda kalır. Hiçbir veri internete gönderilmez. Ayrıntılar için <a href="privacy.html">Gizlilik Politikası</a>.</p>
 
 <h3>Akıllı tarama nasıl çalışır?</h3>
-<p>
-  Fatura fotoğrafını çekersiniz, uygulama tüketim miktarı, tarih ve tutar gibi bilgileri otomatik okur. Okuma işlemi tamamen cihazınızda yapılır. Türkiye, Almanya, Fransa, İtalya, İspanya, İngiltere ve ABD faturalarını destekler.
-</p>
+<p>Fatura fotoğrafını çekersiniz, uygulama tüketim miktarı, tarih ve tutar gibi bilgileri otomatik okur. Okuma işlemi tamamen cihazınızda yapılır. Türkiye, Almanya, Fransa, İtalya, İspanya, İngiltere ve ABD faturalarını destekler.</p>
 
 <h3>Faturamı okuyamıyor, ne yapmalıyım?</h3>
 <p>Şunları deneyin:</p>
 <ul>
   <li>Fotoğrafı iyi ışıkta, gölgesiz ve düz açıdan çekin</li>
   <li>Tüm fatura kadraja girsin, kenarlar kesilmesin</li>
-  <li>Doğru kategoriyi seçtiğinizden emin olun (elektrik faturası için elektrik kategorisi)</li>
+  <li>Doğru kategoriyi seçtiğinizden emin olun</li>
   <li>Okunamıyorsa bilgileri elle girebilirsiniz — sonuç aynı olur</li>
 </ul>
 <p>Faturanız hâlâ okunmuyorsa bize yazın, hangi ülke ve sağlayıcı olduğunu belirtin.</p>
@@ -125,24 +106,16 @@
 </ul>
 
 <h3>Aboneliğimi nasıl iptal ederim?</h3>
-<p>
-  iPhone'unuzda <strong>Ayarlar → [Adınız] → Abonelikler</strong> yolunu izleyerek iptal edebilirsiniz. İptal sonrası abonelik dönem sonuna kadar aktif kalır. Kayıtlı faturalarınız silinmez; yalnızca yeni tarama ve rapor üretimi ücretsiz sınırlara döner.
-</p>
+<p>iPhone'unuzda <strong>Ayarlar → [Adınız] → Abonelikler</strong> yolunu izleyerek iptal edebilirsiniz. İptal sonrası abonelik dönem sonuna kadar aktif kalır. Kayıtlı faturalarınız silinmez; yalnızca yeni tarama ve rapor üretimi ücretsiz sınırlara döner.</p>
 
 <h3>Telefon değiştirdim, aboneliğim gitti mi?</h3>
-<p>
-  Hayır. Uygulama içindeki <strong>Satın Alımları Geri Yükle</strong> seçeneğini kullanın — Ayarlar bölümünde veya abonelik ekranında bulabilirsiniz. Aynı Apple hesabıyla giriş yapmış olmanız yeterlidir.
-</p>
+<p>Hayır. Uygulama içindeki <strong>Satın Alımları Geri Yükle</strong> seçeneğini kullanın — Ayarlar bölümünde veya abonelik ekranında bulabilirsiniz. Aynı Apple hesabıyla giriş yapmış olmanız yeterlidir.</p>
 
 <h3>Emisyon faktörleri nereden geliyor?</h3>
-<p>
-  DEFRA (UK Open Government Licence), IPCC AR4, CNMC ve Carbon Footprint Ltd kaynaklarından. Elektrik faktörü seçtiğiniz bölgeye göre değişir; diğer kategorilerde uluslararası standart değerler kullanılır.
-</p>
+<p>DEFRA (UK Open Government Licence), IPCC AR4, CNMC ve Carbon Footprint Ltd kaynaklarından. Elektrik faktörü seçtiğiniz bölgeye göre değişir; diğer kategorilerde uluslararası standart değerler kullanılır.</p>
 
 <h3>Raporlarım denetim için geçerli mi?</h3>
-<p>
-  Verlora raporları ISO 14064-1 <em>metodolojisine uygun</em> olarak hazırlanır, ancak bağımsız doğrulama veya denetim (ISO 14064-3) içermez. Resmî bir denetim süreci için yetkili bir kuruluşla çalışmanız gerekir.
-</p>
+<p>Verlora raporları ISO 14064-1 <em>metodolojisine uygun</em> olarak hazırlanır, ancak bağımsız doğrulama veya denetim (ISO 14064-3) içermez. Resmî bir denetim süreci için yetkili bir kuruluşla çalışmanız gerekir.</p>
 
 <h3>Hangi cihazlarda çalışır?</h3>
 <p>iPhone, iOS 16 ve üzeri.</p>
@@ -152,8 +125,7 @@
 <footer>
   <a href="privacy.html">Gizlilik Politikası</a>
   <br><br>
-  Verlora · ISO 14064-1 metodolojisine uygun karbon ayak izi takibi.<br>
-  Bu uygulama bağımsız doğrulama veya denetim hizmeti sunmaz.
+  Verlora · ISO 14064-1 metodolojisine uygun karbon ayak izi takibi.<br>Bu uygulama bağımsız doğrulama veya denetim hizmeti sunmaz.
 </footer>
 </div>
 
