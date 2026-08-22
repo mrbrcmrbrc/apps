@@ -21,10 +21,12 @@
   .brand-text{display:flex;flex-direction:column;line-height:1.2;}
   .wordmark{font-size:21px;font-weight:600;color:#fff;letter-spacing:-0.2px;}
   .slogan{font-size:12px;color:var(--mint);letter-spacing:0.2px;margin-top:2px;}
-  .langs{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;}
-  .langs a{font-size:11px;color:rgba(255,255,255,0.6);text-decoration:none;padding:3px 6px;border-radius:5px;}
-  .langs a:hover{color:#fff;background:rgba(255,255,255,0.12);}
-  .langs a.on{color:var(--splash);background:var(--mint);font-weight:600;}
+  .langsel{margin-left:auto;flex-shrink:0;font-size:13px;font-family:inherit;color:#fff;
+    background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.3);
+    border-radius:8px;padding:7px 10px;cursor:pointer;-webkit-appearance:none;appearance:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23ffffff' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 10px center;padding-right:28px;}
+  .langsel option{color:#1A1F1C;background:#fff;}
   .page{max-width:760px;margin:0 auto;padding:28px 20px 56px;}
   .card{background:#fff;border:1px solid var(--sage-muted);border-radius:16px;padding:34px 32px;
         box-shadow:0 2px 8px rgba(10,60,38,0.06);}
@@ -42,7 +44,7 @@
   a{color:var(--emerald-muted);} a:hover{color:var(--emerald);}
   footer{margin-top:24px;text-align:center;color:var(--ink-muted);font-size:13px;line-height:1.6;}
   footer a{margin:0 8px;font-weight:500;}
-  @media (max-width:600px){.card{padding:26px 20px;border-radius:14px;}h1{font-size:24px;}.langs{display:none;}}
+  @media (max-width:600px){.card{padding:26px 20px;border-radius:14px;}h1{font-size:24px;}.wordmark{font-size:19px;}.slogan{font-size:11px;}.langsel{font-size:12px;padding:6px 8px;padding-right:26px;}}
 </style>
 </head>
 <body>
@@ -54,7 +56,7 @@
       <span class="wordmark">Verlora</span>
       <span class="slogan">Pour un avenir durable</span>
     </div>
-    <nav class="langs"><a href="support.html">TR</a><a href="support-en.html">EN</a><a href="support-de.html">DE</a><a href="support-fr.html" class="on">FR</a><a href="support-it.html">IT</a><a href="support-es.html">ES</a></nav>
+    <select class="langsel" onchange="location.href=this.value" aria-label="Dil / Language"><option value="support.html">Türkçe</option><option value="support-en.html">English</option><option value="support-de.html">Deutsch</option><option value="support-fr.html" selected>Français</option><option value="support-it.html">Italiano</option><option value="support-es.html">Español</option></select>
   </div>
 </div>
 
@@ -72,13 +74,13 @@
 <h2>Questions fréquentes</h2>
 
 <h3>Que fait Verlora ?</h3>
-<p>L'application calcule votre empreinte carbone en enregistrant votre consommation dans des catégories telles que l'électricité, l'eau, le gaz naturel, le carburant, les transports et les déchets. Vous pouvez exporter les résultats en rapports PDF et Excel conformes à la méthodologie ISO 14064-1. Adaptée à un usage personnel comme professionnel.</p>
+<p>L'application calcule votre empreinte carbone en enregistrant votre consommation dans des catégories telles que l'électricité, le gaz naturel, l'eau, le chauffage urbain, les carburants, les transports, les déchets, les fluides frigorigènes et les produits achetés. Vous pouvez exporter les résultats en rapports PDF et Excel conformes à la méthodologie ISO 14064-1. Adaptée à un usage personnel comme professionnel.</p>
 
 <h3>Mes données sont-elles en sécurité ?</h3>
 <p>Oui. Verlora n'a pas de serveur ; tout ce que vous saisissez reste sur votre appareil. Aucune donnée n'est envoyée sur internet. Détails dans la <a href="privacy-fr.html">Politique de confidentialité</a>.</p>
 
 <h3>Comment fonctionne le scan intelligent ?</h3>
-<p>Vous photographiez votre facture et l'application lit automatiquement des informations telles que la quantité consommée, la date et le montant. La lecture est effectuée entièrement sur votre appareil. Les factures de Turquie, d'Allemagne, de France, d'Italie, d'Espagne, du Royaume-Uni et des États-Unis sont prises en charge.</p>
+<p>Vous photographiez votre facture et l'application lit automatiquement des informations telles que la quantité consommée, la date et le montant. La lecture est effectuée entièrement sur votre appareil. Elle est calibrée pour les factures de Turquie, d'Allemagne, de France, d'Italie, d'Espagne, du Royaume-Uni et des États-Unis ; chaque mise en page étant différente, la précision de lecture peut varier selon la facture et la qualité de la photo. Vous pouvez toujours compléter manuellement les champs manquants.</p>
 
 <h3>Ma facture n'est pas lue, que faire ?</h3>
 <p>Essayez ceci :</p>

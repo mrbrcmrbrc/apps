@@ -21,10 +21,12 @@
   .brand-text{display:flex;flex-direction:column;line-height:1.2;}
   .wordmark{font-size:21px;font-weight:600;color:#fff;letter-spacing:-0.2px;}
   .slogan{font-size:12px;color:var(--mint);letter-spacing:0.2px;margin-top:2px;}
-  .langs{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;}
-  .langs a{font-size:11px;color:rgba(255,255,255,0.6);text-decoration:none;padding:3px 6px;border-radius:5px;}
-  .langs a:hover{color:#fff;background:rgba(255,255,255,0.12);}
-  .langs a.on{color:var(--splash);background:var(--mint);font-weight:600;}
+  .langsel{margin-left:auto;flex-shrink:0;font-size:13px;font-family:inherit;color:#fff;
+    background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.3);
+    border-radius:8px;padding:7px 10px;cursor:pointer;-webkit-appearance:none;appearance:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23ffffff' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 10px center;padding-right:28px;}
+  .langsel option{color:#1A1F1C;background:#fff;}
   .page{max-width:760px;margin:0 auto;padding:28px 20px 56px;}
   .card{background:#fff;border:1px solid var(--sage-muted);border-radius:16px;padding:34px 32px;
         box-shadow:0 2px 8px rgba(10,60,38,0.06);}
@@ -42,7 +44,7 @@
   a{color:var(--emerald-muted);} a:hover{color:var(--emerald);}
   footer{margin-top:24px;text-align:center;color:var(--ink-muted);font-size:13px;line-height:1.6;}
   footer a{margin:0 8px;font-weight:500;}
-  @media (max-width:600px){.card{padding:26px 20px;border-radius:14px;}h1{font-size:24px;}.langs{display:none;}}
+  @media (max-width:600px){.card{padding:26px 20px;border-radius:14px;}h1{font-size:24px;}.wordmark{font-size:19px;}.slogan{font-size:11px;}.langsel{font-size:12px;padding:6px 8px;padding-right:26px;}}
 </style>
 </head>
 <body>
@@ -54,7 +56,7 @@
       <span class="wordmark">Verlora</span>
       <span class="slogan">Für eine nachhaltige Zukunft</span>
     </div>
-    <nav class="langs"><a href="support.html">TR</a><a href="support-en.html">EN</a><a href="support-de.html" class="on">DE</a><a href="support-fr.html">FR</a><a href="support-it.html">IT</a><a href="support-es.html">ES</a></nav>
+    <select class="langsel" onchange="location.href=this.value" aria-label="Dil / Language"><option value="support.html">Türkçe</option><option value="support-en.html">English</option><option value="support-de.html" selected>Deutsch</option><option value="support-fr.html">Français</option><option value="support-it.html">Italiano</option><option value="support-es.html">Español</option></select>
   </div>
 </div>
 
@@ -72,13 +74,13 @@
 <h2>Häufige Fragen</h2>
 
 <h3>Was macht Verlora?</h3>
-<p>Die App berechnet Ihre CO₂-Bilanz, indem sie Ihren Verbrauch in Kategorien wie Strom, Wasser, Erdgas, Kraftstoff, Verkehr und Abfall erfasst. Die Ergebnisse können Sie als PDF- und Excel-Berichte nach der Methodik von ISO 14064-1 exportieren. Geeignet für private und geschäftliche Nutzung.</p>
+<p>Die App berechnet Ihre CO₂-Bilanz, indem sie Ihren Verbrauch in Kategorien wie Strom, Erdgas, Wasser, Fernwärme, Kraftstoffe, Verkehr, Abfall, Kältemittel und eingekaufte Produkte erfasst. Die Ergebnisse können Sie als PDF- und Excel-Berichte nach der Methodik von ISO 14064-1 exportieren. Geeignet für private und geschäftliche Nutzung.</p>
 
 <h3>Sind meine Daten sicher?</h3>
 <p>Ja. Verlora hat keinen Server; alles, was Sie eingeben, bleibt auf Ihrem Gerät. Es werden keine Daten ins Internet gesendet. Details in der <a href="privacy-de.html">Datenschutzerklärung</a>.</p>
 
 <h3>Wie funktioniert der intelligente Scan?</h3>
-<p>Sie fotografieren Ihre Rechnung und die App liest Angaben wie Verbrauchsmenge, Datum und Betrag automatisch aus. Die Auswertung erfolgt vollständig auf Ihrem Gerät. Unterstützt werden Rechnungen aus der Türkei, Deutschland, Frankreich, Italien, Spanien, dem Vereinigten Königreich und den USA.</p>
+<p>Sie fotografieren Ihre Rechnung und die App liest Angaben wie Verbrauchsmenge, Datum und Betrag automatisch aus. Die Auswertung erfolgt vollständig auf Ihrem Gerät. Sie ist auf Rechnungen aus der Türkei, Deutschland, Frankreich, Italien, Spanien, dem Vereinigten Königreich und den USA abgestimmt; da jedes Rechnungslayout anders ist, kann die Erkennungsgenauigkeit je nach Rechnung und Fotoqualität variieren. Fehlende Angaben können Sie jederzeit manuell ergänzen.</p>
 
 <h3>Meine Rechnung wird nicht erkannt — was tun?</h3>
 <p>Versuchen Sie Folgendes:</p>
