@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#8A5D6E">
+<title>Vistarchi · Gizlilik Politikası</title>
+<style>
+:root{color-scheme:light dark;--bg:#EDE0DC;--card:#FCF9F6;--soft:#F1E7E1;--line:#E3D6D0;--ink:#251E20;--mute:#6A5F61;--accent:#8A5D6E;--h:#70445A;--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='380' height='270'%3E%3Cg fill='none' stroke='%238A5D6E' stroke-opacity='.16' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(34 40) rotate(-12)'%3E%3Cpath d='M0 18 18 2l18 16M5 14v20h26V14M14 34V22h8v12'/%3E%3C/g%3E%3Cg transform='translate(176 24) rotate(8)'%3E%3Crect width='26' height='36' rx='2'/%3E%3Cpath d='M8 9h1M17 9h1M8 18h1M17 18h1M8 27h1M17 27h1'/%3E%3C/g%3E%3Cg transform='translate(300 60) rotate(10)'%3E%3Cpath d='M14 0 0 20h10L6 38l16-22H12z'/%3E%3C/g%3E%3Cg transform='translate(70 176) rotate(-6)'%3E%3Cpath d='M4 0h32l6 28H-2zM1 14h38M20 0v28'/%3E%3C/g%3E%3Cg transform='translate(214 160) rotate(6)'%3E%3Cpath d='M14 38S0 24 0 14a14 14 0 0 1 28 0c0 10-14 24-14 24z'/%3E%3Ccircle cx='14' cy='14' r='5'/%3E%3C/g%3E%3Cg transform='translate(300 214) rotate(-10)'%3E%3Crect width='44' height='16' rx='2'/%3E%3Cpath d='M9 0v7M18 0v5M27 0v7M36 0v5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root{--bg:#1B1719;--card:#332B2F;--soft:#262023;--line:#4A4045;--ink:#F2EEEC;--mute:#B5ABAE;--accent:#D3A5B5;--h:#E2BCC9;--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='380' height='270'%3E%3Cg fill='none' stroke='%238A5D6E' stroke-opacity='.30' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(34 40) rotate(-12)'%3E%3Cpath d='M0 18 18 2l18 16M5 14v20h26V14M14 34V22h8v12'/%3E%3C/g%3E%3Cg transform='translate(176 24) rotate(8)'%3E%3Crect width='26' height='36' rx='2'/%3E%3Cpath d='M8 9h1M17 9h1M8 18h1M17 18h1M8 27h1M17 27h1'/%3E%3C/g%3E%3Cg transform='translate(300 60) rotate(10)'%3E%3Cpath d='M14 0 0 20h10L6 38l16-22H12z'/%3E%3C/g%3E%3Cg transform='translate(70 176) rotate(-6)'%3E%3Cpath d='M4 0h32l6 28H-2zM1 14h38M20 0v28'/%3E%3C/g%3E%3Cg transform='translate(214 160) rotate(6)'%3E%3Cpath d='M14 38S0 24 0 14a14 14 0 0 1 28 0c0 10-14 24-14 24z'/%3E%3Ccircle cx='14' cy='14' r='5'/%3E%3C/g%3E%3Cg transform='translate(300 214) rotate(-10)'%3E%3Crect width='44' height='16' rx='2'/%3E%3Cpath d='M9 0v7M18 0v5M27 0v7M36 0v5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:var(--ink);background:var(--bg) var(--pat)}
+.band{background:linear-gradient(135deg,#8A5D6E,#70445A 55%,#52303F);padding:22px 20px 34px}
+.in{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.mark{width:46px;height:36px;flex-shrink:0}
+.word{font-size:17px;font-weight:500;letter-spacing:.26em;color:#F2C968;line-height:1.3}
+.lang{margin-left:auto;flex-shrink:0;max-width:44%;font:inherit;font-size:14px;color:#fff;min-height:40px;padding:8px 32px 8px 14px;border-radius:20px;border:1px solid rgba(255,255,255,.38);cursor:pointer;-webkit-appearance:none;appearance:none;background:rgba(255,255,255,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23fff' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 13px center}
+.lang option{color:#251E20;background:#fff}
+.lang:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #F2C968;outline-offset:2px}
+.curve{display:block;width:100%;height:26px;margin-top:-25px}
+.page{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px}
+h1{font-size:27px;line-height:1.25;margin:0 0 4px;color:var(--h)}
+.sub{color:var(--mute);font-size:14px;margin:0 0 22px}
+h2{font-size:20px;line-height:1.35;margin:38px 0 12px;padding-bottom:8px;border-bottom:2px solid #D9982B;color:var(--h)}
+h3{font-size:16px;margin:22px 0 4px}
+p,li{font-size:16px}li::marker{color:var(--mute)}p{margin:0 0 10px}
+ul{padding-left:20px;margin:0 0 10px}li{margin-bottom:5px}
+.box{background:var(--soft);border-left:3px solid #D9982B;border-radius:0 12px 12px 0;padding:16px 18px;margin:0 0 8px}
+.box p{margin:0}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:13px}td:first-child{font-weight:600;width:32%}
+a{color:var(--accent)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px;padding:0;list-style:none}.toc li{margin:0}
+.toc a{display:block;padding:8px 14px;border:1px solid var(--line);border-radius:18px;background:var(--soft);font-size:15px;text-decoration:none;color:var(--h)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;color:var(--ink);list-style:none;display:flex;gap:12px;justify-content:space-between;align-items:center;padding:13px 0;font-size:16px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex-shrink:0;width:8px;height:8px;margin-right:4px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px)}
+details[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.ans{margin:0 0 16px;padding:14px 16px;background:var(--soft);border-radius:12px}.ans>:last-child{margin-bottom:0}
+ol{padding-left:22px;margin:0 0 10px}h2[id]{scroll-margin-top:16px}
+footer{margin-top:22px;text-align:center;color:var(--mute);font-size:14px}
+footer a{display:inline-block;padding:8px 10px}
+@media (max-width:600px){.card{padding:24px 18px}h1{font-size:24px}.word{font-size:15px;letter-spacing:.2em}.mark{width:38px;height:30px}td:first-child{width:36%}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in"><svg class="mark" viewBox="6 14 88 62" aria-hidden="true"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="16" x2="0" y2="77"><stop stop-color="#FFE38F"/><stop offset="1" stop-color="#D9982B"/></linearGradient></defs><g fill="none" stroke="url(#g)" stroke-miterlimit="10"><path d="M24 19 50 73 76 19" stroke-width="9"/><path d="M14 38H86" stroke-width="5.5"/><path d="M9.5 43.5l9-11M81.5 43.5l9-11" stroke-width="4.5"/></g></svg><div class="word">VISTARCHI</div>
+<select class="lang" onchange="location.href=this.value" aria-label="Dil"><option value="privacy.html" selected>Türkçe</option><option value="privacy-en.html">English</option><option value="privacy-de.html">Deutsch</option><option value="privacy-fr.html">Français</option><option value="privacy-es.html">Español</option><option value="privacy-it.html">Italiano</option><option value="privacy-pt-br.html">Português (Brasil)</option><option value="privacy-ru.html">Русский</option></select></div></header>
+<svg class="curve" viewBox="0 0 1000 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 27V2Q500 44 1000 2V27z" style="fill:var(--bg)"/><path d="M0 2Q500 44 1000 2" fill="none" stroke="#E0A83C" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+<main class="page"><div class="card">
+<h1>Gizlilik Politikası</h1>
+<p class="sub">Son güncelleme: 26 Aralık 2026</p>
+
+<div class="box"><p><strong>Özet:</strong> Vistarchi verilerinizi toplamaz. Projeleriniz, fotoğraflarınız, videolarınız, ses kayıtlarınız ve raporlarınız telefonunuzda kalır. Hesap açmanız gerekmez. Uygulamada reklam ve izleme yoktur.</p></div>
+
+<h2>1. Veri Sorumlusu</h2>
+<p>Saim Ünsal<br>Uygulama: Vistarchi<br>İletişim: <a href="mailto:mrbrcmrbrc@gmail.com">mrbrcmrbrc@gmail.com</a></p>
+
+<h2>2. Uygulamaya Girdiğiniz Bilgiler</h2>
+<ul>
+<li>Proje, ziyaret ve madde bilgileri, notlar ve terminler</li>
+<li>Fotoğraflar, videolar, ses kayıtları ve bunların metne dönüştürülmüş hali</li>
+<li>Paftalar, evraklar ve üzerlerine koyduğunuz iğneler ile çizimler</li>
+<li>Projelere eklediğiniz kişilerin adı, görevi, firması, telefonu ve e-postası</li>
+<li>Profilinizdeki ad, unvan, firma ve iletişim bilgileri, logonuz ve imzanız</li>
+</ul>
+<p>Bu bilgiler telefonunuzda saklanır. Vistarchi'nin sunucusu yoktur, bu yüzden bilgilerinizi göremeyiz.</p>
+
+<h2>3. Bilgilerinizin Telefonunuzdan Çıktığı Durumlar</h2>
+<p>Yalnız siz istediğinizde:</p>
+<table>
+<tr><th>İşlem</th><th>Ne olur</th></tr>
+<tr><td>iCloud'a yedekleme</td><td>Yedek, kendi iCloud hesabınızdaki Vistarchi klasörüne yazılır. Biz bu klasöre erişemeyiz.</td></tr>
+<tr><td>Paylaşma</td><td>Rapor ve dosyalar, seçtiğiniz kişiye ya da uygulamaya gider.</td></tr>
+<tr><td>Dışa aktarma</td><td>ZIP dosyası, seçtiğiniz yere kaydedilir.</td></tr>
+</table>
+<p>iPhone'unuzun kendi iCloud yedeklemesi açıksa Vistarchi'deki verileriniz bu yedeğe de girebilir. Bunu iPhone'unuzun Ayarlar uygulamasından yönetebilirsiniz.</p>
+
+<h2>4. İnternet Kullanımı</h2>
+<p>Vistarchi internet olmadan da çalışır. İnternet şu durumlarda kullanılır:</p>
+<ul>
+<li><strong>Yeni sürüm denetimi:</strong> Uygulama açılırken App Store'a yeni bir sürüm olup olmadığı sorulur. Bu sorguda uygulamanın kimliği ve telefonunuzun bölge ayarı bulunur, projelerinizden hiçbir bilgi bulunmaz.</li>
+<li><strong>Dil paketleri:</strong> Metne dönüştürme ve rapor çevirisi için gereken paketler Apple'dan indirilir. Her dilin paketi yalnız ilk kullanımda indirilir, sonraki kullanımlarda yeniden indirilmez.</li>
+<li><strong>iCloud:</strong> Yedekleme ve geri yükleme sırasında kullanılır.</li>
+<li><strong>Abonelik:</strong> Satın alma ve abonelik durumu App Store üzerinden yürür.</li>
+</ul>
+<p>Bu bağlantıların tamamı Apple'ın hizmetleriyle kurulur ve <a href="https://www.apple.com/legal/privacy/">Apple'ın gizlilik politikasına</a> tabidir.</p>
+
+<h2>5. Metne Dönüştürme ve Rapor Çevirisi</h2>
+<p>Ses kayıtları ve videolar Apple'ın konuşma tanıma teknolojisiyle telefonunuzda metne dönüştürülür. Rapor çevirisi de Apple'ın çeviri teknolojisiyle telefonunuzda yapılır. Apple, çeviri için hangi uygulamanın hangi dilleri kullandığı gibi kullanım bilgilerini toplayabilir. Bu bilgiler metnin kendisini içermez.</p>
+
+<h2>6. İzinler</h2>
+<table>
+<tr><th>İzin</th><th>Ne için</th></tr>
+<tr><td>Kamera</td><td>Fotoğraf ve video çekmek</td></tr>
+<tr><td>Mikrofon</td><td>Ses kaydı almak ve videoların sesini kaydetmek</td></tr>
+<tr><td>Fotoğraflar</td><td>Seçtiğiniz fotoğraf ve videoları proje adıyla albümlere kaydetmek</td></tr>
+<tr><td>Bildirimler</td><td>Termin ve yedek hatırlatmaları göndermek. Hatırlatmalar telefonunuzda kurulur.</td></tr>
+</table>
+<p>Vistarchi konum ve rehber izni istemez. İzinleri iPhone'unuzun Ayarlar uygulamasından istediğiniz zaman kapatabilirsiniz.</p>
+
+<h2>7. Projelerinize Eklediğiniz Kişiler</h2>
+<p>Başka kişilerin bilgilerini uygulamaya siz girersiniz ve raporlarınızda kiminle paylaşacağınıza siz karar verirsiniz. Bu bilgileri, bulunduğunuz yerdeki kurallara uygun kullanmak sizin sorumluluğunuzdadır.</p>
+
+<h2>8. Abonelik ve Ödeme</h2>
+<p>Abonelik Apple App Store üzerinden alınır. Ödemeyi Apple işler. Kart ve ödeme bilgilerinizi görmeyiz, saklamayız.</p>
+
+<h2>9. Saklama ve Silme</h2>
+<ul>
+<li>Projelerinizi ya da tüm içeriği istediğiniz zaman uygulama içinden silebilirsiniz.</li>
+<li>Uygulamayı silerseniz içindeki verileriniz ve telefonunuzdaki yedek de silinir.</li>
+<li>iCloud'daki yedekleriniz siz silene kadar kalır. Bunları Dosyalar uygulamasından silebilirsiniz.</li>
+<li>Geri Al için tutulan kopyalar 7 gün sonra silinir.</li>
+</ul>
+
+<h2>10. Güvenlik</h2>
+<p>Telefonunuzdaki verileriniz iPhone'unuzun kendi güvenliğiyle korunur, bu yüzden parola kullanmanızı öneririz. Yedek klasörü ve ZIP dosyaları ayrıca şifrelenmez. Bunları yalnız güvendiğiniz yerlerde saklayın ve güvendiğiniz kişilerle paylaşın.</p>
+
+<h2>11. İletişim</h2>
+<p>Destek için e-posta gönderdiğinizde adresinizi ve yazdıklarınızı yalnız size yanıt vermek için kullanırız. Silinmesini isterseniz sileriz.</p>
+
+<h2>12. Çocukların Gizliliği</h2>
+<p>Vistarchi iş için kullanılan bir uygulamadır, çocuklara yönelik değildir. Çocuklardan bilerek veri toplamayız.</p>
+
+<h2>13. Haklarınız (KVKK ve GDPR)</h2>
+<p>Verilerinize erişme, düzeltme, silme ve işlenmesine itiraz etme haklarınız vardır. Bilgileriniz telefonunuzda olduğu için istediğiniz zaman uygulamada görebilir ve silebilirsiniz. Soru ve talepleriniz için <a href="mailto:mrbrcmrbrc@gmail.com">mrbrcmrbrc@gmail.com</a> adresine yazabilirsiniz.</p>
+
+<h2>14. Değişiklikler</h2>
+<p>Bu politika değişirse yeni hali bu sayfada yayımlanır ve üstteki tarih güncellenir.</p>
+
+</div>
+<footer><a href="support.html">Yardım ve Destek</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Kullanım Koşulları</a><br>© 2026 Vistarchi</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#8A5D6E">
+<title>Vistarchi · Yardım ve Destek</title>
+<style>
+:root{color-scheme:light dark;--bg:#EDE0DC;--card:#FCF9F6;--soft:#F1E7E1;--line:#E3D6D0;--ink:#251E20;--mute:#6A5F61;--accent:#8A5D6E;--h:#70445A;--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='380' height='270'%3E%3Cg fill='none' stroke='%238A5D6E' stroke-opacity='.16' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(34 40) rotate(-12)'%3E%3Cpath d='M0 18 18 2l18 16M5 14v20h26V14M14 34V22h8v12'/%3E%3C/g%3E%3Cg transform='translate(176 24) rotate(8)'%3E%3Crect width='26' height='36' rx='2'/%3E%3Cpath d='M8 9h1M17 9h1M8 18h1M17 18h1M8 27h1M17 27h1'/%3E%3C/g%3E%3Cg transform='translate(300 60) rotate(10)'%3E%3Cpath d='M14 0 0 20h10L6 38l16-22H12z'/%3E%3C/g%3E%3Cg transform='translate(70 176) rotate(-6)'%3E%3Cpath d='M4 0h32l6 28H-2zM1 14h38M20 0v28'/%3E%3C/g%3E%3Cg transform='translate(214 160) rotate(6)'%3E%3Cpath d='M14 38S0 24 0 14a14 14 0 0 1 28 0c0 10-14 24-14 24z'/%3E%3Ccircle cx='14' cy='14' r='5'/%3E%3C/g%3E%3Cg transform='translate(300 214) rotate(-10)'%3E%3Crect width='44' height='16' rx='2'/%3E%3Cpath d='M9 0v7M18 0v5M27 0v7M36 0v5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root{--bg:#1B1719;--card:#332B2F;--soft:#262023;--line:#4A4045;--ink:#F2EEEC;--mute:#B5ABAE;--accent:#D3A5B5;--h:#E2BCC9;--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='380' height='270'%3E%3Cg fill='none' stroke='%238A5D6E' stroke-opacity='.30' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(34 40) rotate(-12)'%3E%3Cpath d='M0 18 18 2l18 16M5 14v20h26V14M14 34V22h8v12'/%3E%3C/g%3E%3Cg transform='translate(176 24) rotate(8)'%3E%3Crect width='26' height='36' rx='2'/%3E%3Cpath d='M8 9h1M17 9h1M8 18h1M17 18h1M8 27h1M17 27h1'/%3E%3C/g%3E%3Cg transform='translate(300 60) rotate(10)'%3E%3Cpath d='M14 0 0 20h10L6 38l16-22H12z'/%3E%3C/g%3E%3Cg transform='translate(70 176) rotate(-6)'%3E%3Cpath d='M4 0h32l6 28H-2zM1 14h38M20 0v28'/%3E%3C/g%3E%3Cg transform='translate(214 160) rotate(6)'%3E%3Cpath d='M14 38S0 24 0 14a14 14 0 0 1 28 0c0 10-14 24-14 24z'/%3E%3Ccircle cx='14' cy='14' r='5'/%3E%3C/g%3E%3Cg transform='translate(300 214) rotate(-10)'%3E%3Crect width='44' height='16' rx='2'/%3E%3Cpath d='M9 0v7M18 0v5M27 0v7M36 0v5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:var(--ink);background:var(--bg) var(--pat)}
+.band{background:linear-gradient(135deg,#8A5D6E,#70445A 55%,#52303F);padding:22px 20px 34px}
+.in{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.mark{width:46px;height:36px;flex-shrink:0}
+.word{font-size:17px;font-weight:500;letter-spacing:.26em;color:#F2C968;line-height:1.3}
+.lang{margin-left:auto;flex-shrink:0;max-width:44%;font:inherit;font-size:14px;color:#fff;min-height:40px;padding:8px 32px 8px 14px;border-radius:20px;border:1px solid rgba(255,255,255,.38);cursor:pointer;-webkit-appearance:none;appearance:none;background:rgba(255,255,255,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23fff' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 13px center}
+.lang option{color:#251E20;background:#fff}
+.lang:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #F2C968;outline-offset:2px}
+.curve{display:block;width:100%;height:26px;margin-top:-25px}
+.page{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px}
+h1{font-size:27px;line-height:1.25;margin:0 0 4px;color:var(--h)}
+.sub{color:var(--mute);font-size:14px;margin:0 0 22px}
+h2{font-size:20px;line-height:1.35;margin:38px 0 12px;padding-bottom:8px;border-bottom:2px solid #D9982B;color:var(--h)}
+h3{font-size:16px;margin:22px 0 4px}
+p,li{font-size:16px}li::marker{color:var(--mute)}p{margin:0 0 10px}
+ul{padding-left:20px;margin:0 0 10px}li{margin-bottom:5px}
+.box{background:var(--soft);border-left:3px solid #D9982B;border-radius:0 12px 12px 0;padding:16px 18px;margin:0 0 8px}
+.box p{margin:0}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:13px}td:first-child{font-weight:600;width:32%}
+a{color:var(--accent)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px;padding:0;list-style:none}.toc li{margin:0}
+.toc a{display:block;padding:8px 14px;border:1px solid var(--line);border-radius:18px;background:var(--soft);font-size:15px;text-decoration:none;color:var(--h)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;color:var(--ink);list-style:none;display:flex;gap:12px;justify-content:space-between;align-items:center;padding:13px 0;font-size:16px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex-shrink:0;width:8px;height:8px;margin-right:4px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px)}
+details[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.ans{margin:0 0 16px;padding:14px 16px;background:var(--soft);border-radius:12px}.ans>:last-child{margin-bottom:0}
+ol{padding-left:22px;margin:0 0 10px}h2[id]{scroll-margin-top:16px}
+footer{margin-top:22px;text-align:center;color:var(--mute);font-size:14px}
+footer a{display:inline-block;padding:8px 10px}
+@media (max-width:600px){.card{padding:24px 18px}h1{font-size:24px}.word{font-size:15px;letter-spacing:.2em}.mark{width:38px;height:30px}td:first-child{width:36%}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in"><svg class="mark" viewBox="6 14 88 62" aria-hidden="true"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="16" x2="0" y2="77"><stop stop-color="#FFE38F"/><stop offset="1" stop-color="#D9982B"/></linearGradient></defs><g fill="none" stroke="url(#g)" stroke-miterlimit="10"><path d="M24 19 50 73 76 19" stroke-width="9"/><path d="M14 38H86" stroke-width="5.5"/><path d="M9.5 43.5l9-11M81.5 43.5l9-11" stroke-width="4.5"/></g></svg><div class="word">VISTARCHI</div>
+<select class="lang" onchange="location.href=this.value" aria-label="Dil"><option value="support.html" selected>Türkçe</option><option value="support-en.html">English</option><option value="support-de.html">Deutsch</option><option value="support-fr.html">Français</option><option value="support-es.html">Español</option><option value="support-it.html">Italiano</option><option value="support-pt-br.html">Português (Brasil)</option><option value="support-ru.html">Русский</option></select></div></header>
+<svg class="curve" viewBox="0 0 1000 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 27V2Q500 44 1000 2V27z" style="fill:var(--bg)"/><path d="M0 2Q500 44 1000 2" fill="none" stroke="#E0A83C" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+<main class="page"><div class="card">
+<h1>Yardım ve Destek</h1>
+<p class="sub">Sık sorulan sorular ve iletişim</p>
+
+<div class="box"><p><strong>Bize yazın:</strong> <a href="mailto:mrbrcmrbrc@gmail.com">mrbrcmrbrc@gmail.com</a><br>Sorularınızı, hata bildirimlerinizi ve önerilerinizi bekliyoruz. Bir hata bildirirken iPhone modelinizi, iOS sürümünüzü ve Vistarchi sürümünüzü yazarsanız size daha hızlı yardımcı oluruz.</p><p style="margin-top:10px">iOS sürümünüzü iPhone'unuzun Ayarlar › Genel › Hakkında ekranında, Vistarchi sürümünüzü uygulamanın Ayarlar ekranındaki Hakkında bölümünde görebilirsiniz.</p></div>
+<ul class="toc"><li><a href="#start">Başlarken</a></li><li><a href="#capture">Kamera ve Ses</a></li><li><a href="#plans">Pafta ve Evrak</a></li><li><a href="#move">Taşı</a></li><li><a href="#report">Rapor ve Paylaşma</a></li><li><a href="#reminders">Hatırlatmalar</a></li><li><a href="#archive">Arşiv ve Kurtarma</a></li><li><a href="#subscription">Abonelik</a></li><li><a href="#trouble">Sorun Giderme</a></li></ul>
+
+<h2 id="start">Başlarken</h2>
+<details><summary>Proje, ziyaret, kategori ve madde ne anlama gelir?</summary><div class="ans"><p>Her şey bir projenin içindedir. Projede ziyaretler, ziyarette kategoriler, kategoride maddeler bulunur. Fotoğraf, video, ses kaydı ve notlar maddeye eklenir. Paftalar, evraklar ve kişiler projeye aittir ve maddelere bağlanır.</p></div></details>
+<details><summary>Yeni ziyaret oluştururken kategori ve maddeleri baştan yazmak gerekir mi?</summary><div class="ans"><p>Hayır. Yeni Ziyaret ekranında önceki ziyaretten başlayabilirsiniz. Tümünü Getir kategori ve maddelerin hepsini getirir. Seçerek Getir ile yalnız istediklerinizi alabilirsiniz, örneğin sadece devam eden maddeleri. Önceki ziyaret değişmez.</p></div></details>
+<details><summary>Önceki ziyaretten getirilen fotoğraflar telefonda iki kat yer kaplar mı?</summary><div class="ans"><p>Hayır. İki ziyaret aynı dosyayı kullanır, telefonunuzda ikinci bir kopya oluşmaz. Fotoğrafı bir ziyaretten silerseniz diğer ziyarette kalır.</p></div></details>
+<details><summary>Kategorileri her projede yeniden oluşturmak gerekir mi?</summary><div class="ans"><p>Hayır. Şablonlar sekmesinde kendi kategori listenizi hazırlayın ve varsayılan yapın. Yeni projeler bu şablonla açılır, mevcut projeler etkilenmez.</p></div></details>
+<details><summary>Bir kayıt silinince diğer kayıtların numaraları neden değişir?</summary><div class="ans"><p>Kategori, madde, fotoğraf, video, ses kaydı, pafta ve evrak numaraları listedeki sırayı gösterir. Biri silinince ya da başka yere taşınınca sonrakiler birer numara öne kayar. Sıralamayı değiştirmek de numaraları değiştirir.</p><p>Örneğin Madde 2.3 silinirse Madde 2.4, Madde 2.3 olur. İçindeki Foto-2.4-01 de Foto-2.3-01 olur.</p><p>Ziyaretler tarihe göre numaralanır.</p></div></details>
+<details><summary>Numaralar değişince önceki raporlar ve maddelere bağlı kayıtlar etkilenir mi?</summary><div class="ans"><p>Daha önce gönderdiğiniz raporlar değişmez. Yeni hazırladığınız raporda güncel numaralar yazar. İğneler, sorumlu kişiler ve bağlı kayıtlar doğru maddede kalır.</p><p>Bir kaydı uzun süre takip edecekseniz ona ad verin. Verdiğiniz ad, numara değişse de aynı kalır.</p></div></details>
+<details><summary>Vistarchi hangi iPhone'larda çalışır?</summary><div class="ans"><p>iOS 26.2 ya da daha yeni bir sürüm gerekir. iPhone 11 ve sonraki modeller ile iPhone SE (2. nesil ve sonrası) bu sürüme güncellenebilir.</p><p>Daha eski bir iOS sürümünde App Store uygulamayı yüklemez. Önce iPhone'unuzu Ayarlar › Genel › Yazılım Güncelleme ekranından güncelleyin.</p></div></details>
+
+<h2 id="capture">Kamera ve Ses</h2>
+<details><summary>Fotoğraf, video ya da ses kaydı sonradan bir maddeye eklenebilir mi?</summary><div class="ans"><p>Evet. Ekranın altındaki Kamera ve Ses düğmeleriyle aldığınız kayıtlar Bekleyenler'e düşer. Bunları Kitaplık'tan istediğiniz maddeye taşıyabilirsiniz.</p></div></details>
+<details><summary>Ses kayıtları ve videolar nasıl metne dönüştürülür?</summary><div class="ans"><p>Kaydı açın ve ✦ simgesine dokunun. Oluşan metni düzeltebilirsiniz. İlk kullanımda dil paketi indirilir, bunun için internet gerekir. Sonrasında dönüştürme telefonunuzda yapılır.</p></div></details>
+<details><summary>Konuşma Dili ayarı ne işe yarar?</summary><div class="ans"><p>Ses kayıtları ve videolar seçilen dilde algılanır, başka bir dile çevrilmez. Seçili dil ile kayıtta konuşulan dilin farklı olması, metnin yanlış dönüştürülmesine sebep olur. Örneğin İngilizce bir kayıt için Konuşma Dili İngilizce olmalıdır.</p><p>Dili kalıcı olarak Ayarlar › Kamera ve Ses ekranından değiştirebilirsiniz. Uyarı pencerelerinden yaptığınız dil değişikliği yalnız o kaydı ya da o raporu etkiler.</p></div></details>
+<details><summary>Dönüştürülen metin yanlış ya da anlamsızsa ne yapılmalı?</summary><div class="ans"><p>Büyük olasılıkla Konuşma Dili, kayıtta konuşulan dilden farklıdır.</p><ol><li>Metni açıp silin ve kaydedin.</li><li>Ayarlar › Kamera ve Ses ekranından doğru dili seçin.</li><li>Kayda dönüp ✦ simgesine yeniden dokunun.</li></ol><p>Doğru dilde de hatalar olabilir. Metni raporda kullanmadan önce kontrol edin.</p></div></details>
+<details><summary>Metne dönüştürme işlemi neden uzun sürebilir?</summary><div class="ans"><p>Süre, kaydın uzunluğuna ve konuşulan dile göre değişir. Türkçe ve Rusça kayıtlar diğer dillere göre daha uzun sürebilir. İşlem bitmeden kayıttan ya da uygulamadan çıkarsanız baştan başlamanız gerekebilir.</p></div></details>
+<details><summary>Ses kaydı neden kendiliğinden duraklar?</summary><div class="ans"><p>Ses seviyesi 2 dakika boyunca çok düşük kalırsa kayıt duraklatılır. Böylece unutulan bir kayıt saatlerce sürmez. O ana kadarki kaydınız durur, isterseniz kayda devam edebilirsiniz.</p></div></details>
+<details><summary>Bir fotoğraf silinince ona bağlı ses kaydı da silinir mi?</summary><div class="ans"><p>Hayır. Ses kaydı maddede bağımsız bir kayıt olarak kalır.</p></div></details>
+<details><summary>Eklenen dosyalarda boyut ve süre sınırları nelerdir?</summary><div class="ans"><ul><li>Galeriden bir seferde en fazla 20 öğe seçilir.</li><li>Galeriden eklenen videolar en fazla 5 dakika olabilir.</li><li>Uygulamada aldığınız ses kayıtlarında süre sınırı yoktur. Dosyadan eklenen ses kayıtları en fazla 2 saat olabilir. Daha uzun kayıtları bölümlere ayırıp ekleyebilirsiniz.</li><li>Pafta ve evraklar en fazla 50 MB olabilir. Şifreli PDF eklenmez.</li></ul><p>Bu sınırlar telefonunuzun çabuk dolmasını önler ve yedeklerinizin küçük kalmasını sağlar.</p></div></details>
+
+<h2 id="plans">Pafta ve Evrak</h2>
+<details><summary>Paftadan ya da evraktan kırpılan görüntü nereye kaydedilir?</summary><div class="ans"><p>Seçtiğiniz maddenin Medya bölümüne fotoğraf olarak eklenir. Adı, kırpıldığı dosyanın adı ve sayfa numarasıdır, örneğin “Zemin Kat Planı · Sayfa 2”. Diğer fotoğraflar gibi üzerine çizim yapabilir ve rapora ekleyebilirsiniz. Asıl pafta ya da evrak değişmez.</p></div></details>
+<details><summary>Pafta ve evrakta kırpma ne işe yarar?</summary><div class="ans"><p>Paftanın yalnız ilgili bölümünü raporda, maddenin yanında göstermenizi sağlar. Aynı sayfadan arka arkaya birkaç yer kırpıp hepsini birden ekleyebilirsiniz. Raporun fotoğraf oranına uyması için Oran'dan Rapor 4:3'ü seçin.</p></div></details>
+<details><summary>Pafta dosyası yenisiyle değiştirilince iğneler ve çizimler kaybolur mu?</summary><div class="ans"><p>Hayır. Yeni paftayı ayrı bir dosya olarak eklemeyin. Eski paftayı açıp üstteki menüde bulunan iki kareli değiştirme simgesiyle dosyasını değiştirin. İğneler ve çizimler sayfadaki yerlerinde kalır. Yeni dosyada daha az sayfa varsa yalnız olmayan sayfalardaki iğneler ve çizimler kaldırılır. Uygulama bunu önceden söyler.</p></div></details>
+<details><summary>Paftada önceki ziyaretin iğneleri neden görünmüyor?</summary><div class="ans"><p>Pafta açılınca son ziyaretin iğneleri gösterilir, böylece aynı maddenin iğneleri üst üste binmez. Önceki iğneler silinmez. Görmek için paftadaki filtreden o ziyareti seçin.</p></div></details>
+<details><summary>Aynı evrak birden çok maddeye bağlanabilir mi?</summary><div class="ans"><p>Evet. Evrakı projeye bir kez ekleyin, sonra her maddenin Evraklar satırından bağlayın. Evrakı projeden silerseniz bağlı olduğu tüm maddelerden kalkar.</p></div></details>
+
+<h2 id="move">Taşı</h2>
+<details><summary>Fotoğraf, video ya da ses kaydı başka bir maddeye nasıl taşınır?</summary><div class="ans"><ol><li>Kitaplık'ta ya da maddenin fotoğraf veya ses listesinde ⋯ menüsünden Seç'e dokunun.</li><li>Taşınacakları seçin ve Taşı simgesine dokunun.</li><li>Üstteki başlıktan ziyareti, listeden maddeyi seçip onaylayın.</li></ol></div></details>
+<details><summary>Fotoğraf, video ve ses kayıtları nerelere taşınabilir?</summary><div class="ans"><ul><li>Bekleyenler'deki kayıtlar her projeye taşınabilir.</li><li>Bir maddedeki kayıtlar yalnız kendi projesi içinde taşınır.</li><li>Paftalar ve evraklar projeye aittir, taşınmaz.</li></ul></div></details>
+<details><summary>Yanlış projeye eklenen bir kayıt nasıl düzeltilir?</summary><div class="ans"><p>Maddenin fotoğraf ya da ses listesini açın, kaydı seçin ve Taşı'da Bekleyenler'i seçin. Kayıt Bekleyenler'e döner. Oradan doğru projeye taşıyabilirsiniz.</p></div></details>
+<details><summary>Fotoğraf taşınınca ona bağlı ses kaydına ne olur?</summary><div class="ans"><p>Bağlı ses kayıtları fotoğrafla birlikte gider. Yalnız ses kaydını taşırsanız fotoğrafla yeniden aynı yere gelene kadar ayrı bir kayıt olarak görünür.</p></div></details>
+
+<h2 id="report">Rapor ve Paylaşma</h2>
+<details><summary>Rapor projenin tamamı yerine tek bir ziyaret için hazırlanabilir mi?</summary><div class="ans"><p>Evet. O ziyaretin ⋯ menüsündeki Paylaş'a dokunun. Projenin tamamı için proje ekranının sağ üstündeki paylaş simgesini, birden çok proje için Projeler ekranındaki ⋯ › Seç'i kullanın.</p></div></details>
+<details><summary>Raporda yalnız belirli durumdaki maddeler gösterilebilir mi?</summary><div class="ans"><p>Evet. Paylaş ekranında durumları seçin, örneğin yalnız devam edenleri. Rapora, dosyalara ve albüme yalnız bu durumdaki maddeler girer.</p></div></details>
+<details><summary>Fotoğraflar tam kalitede nasıl gönderilir?</summary><div class="ans"><p>Rapora giren fotoğraflar, dosya çok büyümesin diye küçültülür. Paylaş ekranında Fotoğraflar satırını Dosya Olarak Ekle ya da Her İkisi yaparsanız fotoğraflar tam kalitede ayrıca gönderilir.</p></div></details>
+<details><summary>Fotoğraflar çizimsiz paylaşılabilir mi?</summary><div class="ans"><p>Evet. Çizim yaptığınız fotoğrafların orijinali saklanır. Paylaşırken Orijinal'i seçerseniz çizimsiz hali gider.</p></div></details>
+<details><summary>Rapor başka bir dilde gönderilebilir mi?</summary><div class="ans"><p>Evet. Paylaş ekranında Raporu Çevir'i açın ve dili seçin. Özel adlar ve verdiğiniz dosya adları çevrilmez. Otomatik çeviri hata yapabilir, göndermeden önce kontrol edin.</p></div></details>
+<details><summary>Word raporu telefonda neden farklı görünür?</summary><div class="ans"><p>Telefonunuzdaki önizlemeler Word'ün sayfa düzenini her zaman doğru göstermez. Dosyayı Word'de açın.</p></div></details>
+<details><summary>Bir proje başka bir Vistarchi kullanıcısına gönderilebilir mi?</summary><div class="ans"><p>Evet. Projeler ekranında projeyi seçin, Paylaş'ta ZIP'i kullanın. Karşı taraf dosyayı Vistarchi ile açar ve Proje Ekle ile kendi projelerine ekler. Dosyada profiliniz, logonuz ve imzanız bulunmaz.</p></div></details>
+
+<h2 id="reminders">Hatırlatmalar</h2>
+<details><summary>Termin hatırlatması nasıl kurulur?</summary><div class="ans"><p>Ayarlar › Hatırlatmalar ekranını açın ve projeye dokunun. İki yol var:</p><ul><li><strong>Otomatik:</strong> Hatırlat'ı açın. Projenin tüm terminleri, sonradan ekleyecekleriniz de, seçtiğiniz zamanda hatırlatılır. Başlangıç ayarı 3 gün önce, saat 09.00'dur.</li><li><strong>Elle:</strong> Hatırlat kapalıyken terminleri seçin, günü ve saati belirleyin, ✓ ile kaydedin.</li></ul></div></details>
+<details><summary>Hangi terminler için hatırlatma gelmez?</summary><div class="ans"><p>Termini olmayan ya da geçmiş olanlar, tamamlanan ve uygulanamaz maddeler, kapanan projeler hatırlatılmaz. Bir termini değiştirirseniz hatırlatması da onunla birlikte kayar.</p></div></details>
+<details><summary>Bir projenin hatırlatmaları nasıl durdurulur?</summary><div class="ans"><p>Hatırlatmalar ekranında projenin kartını sola kaydırıp Kapat'a dokunun. Hatırlatmalar silinmez, aynı yerden yeniden açabilirsiniz.</p></div></details>
+<details><summary>Hatırlatma bildirimi gelmiyorsa ne yapılmalı?</summary><div class="ans"><ul><li>Hatırlatmalar ekranında Termin Hatırlatmaları açık olmalı.</li><li>iPhone'unuzun Ayarlar uygulamasında Vistarchi için bildirimlere izin verilmiş olmalı.</li><li>Planlanmış listesinde hatırlatmayı görüyor olmalısınız.</li></ul><p>Telefonunuza aynı anda en yakın 60 bildirim kurulur. Daha fazlası varsa uygulamayı açtıkça sıradakiler eklenir.</p></div></details>
+
+
+<h2 id="archive">Arşiv ve Kurtarma</h2>
+<p>Verileriniz telefonunuzda durur, bu yüzden düzenli yedek almanız önemlidir. Tüm işlemler Ayarlar › Arşiv ve Kurtarma ekranındadır.</p>
+<table>
+<tr><th>İşlem</th><th>Ne yapar</th></tr>
+<tr><td>Yedekle</td><td>Uygulamanın şu anki halini iCloud'a ya da telefona yedekler.</td></tr>
+<tr><td>Dışa Aktar</td><td>Uygulamanın tamamını tek bir ZIP dosyası yapar.</td></tr>
+<tr><td>Geri Yükle</td><td>Yedekten ya da ZIP'ten verileri geri getirir.</td></tr>
+<tr><td>Geri Al</td><td>Son yedeklemeyi ya da geri yüklemeyi 7 gün içinde geri alır.</td></tr>
+</table>
+<details><summary>Yedek konumu olarak iCloud mu, telefon mu seçilmeli?</summary><div class="ans"><p>iCloud'u öneririz. Telefonunuzdaki yedek, uygulamayı silerseniz onunla birlikte silinir. Telefonunuz kaybolursa yedek de kaybolur. Telefonu seçerseniz yedek klasörünün bir kopyasını başka bir yerde de saklayın.</p></div></details>
+<details><summary>Yedeğin içinde neler var?</summary><div class="ans"><p>Tüm projeler ve dosyaları, Bekleyenler, profil, ayarlar, şablonlar ve hatırlatmalar. Klasörler proje, ziyaret ve kategori adlarıyla düzenlenir, içine Dosyalar uygulamasından bakabilirsiniz. Klasörleri ve dosyaları elle değiştirmeyin.</p></div></details>
+<details><summary>Her yedekleme ayrı bir kopya olarak mı saklanır?</summary><div class="ans"><p>Hayır. Her yedekleme aynı konumdaki öncekinin üstüne yazılır, yalnız değişenler kopyalanır. Uygulamada sildiğiniz proje, bir sonraki yedeklemede yedekten de çıkar. Klasörün adındaki tarih, son yedeğin tarihidir.</p><p>Bir hali ayrıca saklamak için Dışa Aktar'ı kullanın ya da tarihli yedek klasörünün tamamını kopyalayın.</p></div></details>
+<details><summary>Dışa Aktar ne zaman kullanılır?</summary><div class="ans"><ul><li>Belirli bir günün halini ayrıca saklamak istediğinizde</li><li>Yedeği iCloud dışında bir bulutta tutmak istediğinizde</li><li>Başka bir telefona geçerken</li></ul><p>Yalnız bir ya da birkaç projeyi göndermek için Projeler ekranında projeleri seçin, Paylaş'ta ZIP'i kullanın. Bu dosyada profiliniz ve ayarlarınız bulunmaz.</p></div></details>
+<details><summary>Proje Ekle ile Geri Yükle arasındaki fark nedir?</summary><div class="ans"><ul><li><strong>Proje Ekle:</strong> Yalnız seçtiğiniz projeleri getirir. Diğer projeleriniz, profiliniz ve ayarlarınız değişmez. Aynı proje uygulamada varsa size sorar, onaylarsanız yedekteki haliyle değiştirir.</li><li><strong>Geri Yükle:</strong> Uygulamadaki tüm verileri yedekle değiştirir.</li></ul></div></details>
+<details><summary>Yeni telefona geçerken veriler nasıl taşınır?</summary><div class="ans"><ol><li>Eski telefonunuzda iCloud'a yedek alın ve tamamlanmasını bekleyin.</li><li>Yeni telefonunuza aynı Apple hesabıyla Vistarchi'yi yükleyin.</li><li>Arşiv ve Kurtarma › Geri Yükle'yi açın. iCloud yedeğiniz listede görünür, seçip geri yükleyin.</li></ol><p>iCloud kullanmıyorsanız eski telefonunuzda Dışa Aktar ile ZIP oluşturun. Yeni telefonunuzda Geri Yükle ekranındaki ZIP Dosyası Seç satırıyla açın.</p></div></details>
+<details><summary>Yanlışlıkla silinen bir proje geri getirilebilir mi?</summary><div class="ans"><p>Yedeğiniz varsa evet. Sildikten sonra yeniden yedek almadan Geri Yükle ekranını açın, Proje Ekle ile projeyi seçin. Sildikten sonra yedek aldıysanız önce Geri Al ile yedeği önceki haline döndürün. Bunun için 7 gününüz var. Hiç yedeklenmemiş veriler geri getirilemez.</p></div></details>
+<details><summary>Geri Al ile neler geri alınabilir?</summary><div class="ans"><ul><li><strong>Yedekleme:</strong> Yedek, son yedeklemeden önceki haline döner. Uygulamadaki verileriniz değişmez.</li><li><strong>Geri yükleme:</strong> Uygulama, geri yüklemeden önceki haline döner. Geri yüklemeden sonra yaptığınız değişiklikler silinir. Proje Ekle'de bu yalnız mevcut bir proje değiştirildiyse kullanılabilir.</li></ul><p>Her işlem bir kez geri alınabilir, süre 7 gündür.</p></div></details>
+<details><summary>“Yedeklenmemiş değişiklik var” uyarısı ne anlama gelir?</summary><div class="ans"><p>Son yedekten sonra projelerinizde ya da profilinizde bir şey değişmiş demektir. iCloud'a ya da telefona yedek aldığınızda uyarı kalkar. Uyarıyı Yedekle ekranındaki Hatırlat ayarından kapatabilirsiniz.</p></div></details>
+
+
+<h2 id="subscription">Abonelik</h2>
+<details><summary>Ücretsiz deneme süreci nasıl ilerler?</summary><div class="ans"><p>Vistarchi'yi 14 gün boyunca tüm özellikleriyle ücretsiz kullanabilirsiniz. Süre, uygulamayı ilk indirdiğiniz gün başlar, silip yeniden yüklemek süreyi yenilemez. Ödeme bilgisi istenmez ve süre bitince sizden ücret alınmaz. Devam etmek isterseniz aylık ya da yıllık aboneliği siz başlatırsınız. Deneme bitmeden abone olursanız ücret o gün alınır, kalan deneme günleri eklenmez.</p></div></details>
+<details><summary>Deneme süresi ya da abonelik süresi bitince verilere ne olur?</summary><div class="ans"><p>Verileriniz silinmez, kayıtlı hatırlatmalarınızın bildirimleri gelmeye devam eder.</p><ul><li><strong>Açık kalanlar:</strong> Görüntüleme, paylaşma ve yedekleme.</li><li><strong>Abonelik gerektirenler:</strong> Ekleme, düzenleme, takip (durum, termin, sorumlu kişi ve hatırlatmalar), metne dönüştürme ve raporlama.</li><li><strong>Silme:</strong> Projeler ve kayıtlı hatırlatmalar silinebilir, Tüm İçeriği Sil ve Uygulamayı Sıfırla kullanılabilir. Diğer silme işlemleri abonelik gerektirir.</li></ul></div></details>
+<details><summary>Abonelik nasıl iptal edilir?</summary><div class="ans"><p>Uygulamada Ayarlar › Abonelik ekranını açın ve Aboneliği Yönet'e dokunun. iPhone'unuzun Ayarlar uygulamasında adınıza, sonra Abonelikler'e dokunarak da iptal edebilirsiniz. İptal ettikten sonra, ödediğiniz sürenin sonuna kadar tüm özellikleri kullanabilirsiniz. Uygulamayı silmek aboneliği iptal etmez.</p></div></details>
+<details><summary>Aylık ve yıllık abonelik türleri arasında nasıl geçiş yapılır?</summary><div class="ans"><p>Ayarlar › Abonelik ekranında Aboneliği Yönet'e dokunun ve yeni türü seçin. Değişiklik, içinde bulunduğunuz dönem bitince başlar.</p></div></details>
+<details><summary>Telefon değişince abonelik devam eder mi?</summary><div class="ans"><p>Evet. Abonelik Apple hesabınıza bağlıdır. Yeni telefonunuzda aynı hesabı kullanırsanız uygulama aboneliğinizi kendiliğinden tanır. Tanımazsa Ayarlar › Abonelik ekranındaki Satın Alımları Geri Yükle'ye dokunun.</p></div></details>
+
+<h2 id="trouble">Sorun Giderme</h2>
+<details><summary>Kamera, mikrofon ya da fotoğraflara erişilemiyorsa ne yapılmalı?</summary><div class="ans"><p>iPhone'unuzun Ayarlar uygulamasında Vistarchi'yi bulun ve ilgili izni açın.</p></div></details>
+<details><summary>iCloud'a yedek alınamıyorsa ne yapılmalı?</summary><div class="ans"><ul><li>Ayarlar › Apple Hesabı › iCloud › Drive bölümünde iCloud Drive açık olmalı. Aynı ekrandaki uygulama listesinde Vistarchi de açık olmalı.</li><li>iCloud'da ve telefonunuzda yeterli boş alan olmalı. Yedek önce telefonunuzda hazırlanır.</li><li>İnternet bağlantınızı kontrol edin. Büyük yedeklerin yüklenmesi zaman alabilir.</li></ul></div></details>
+<details><summary>“Verileriniz Güvende” ekranı çıkarsa ne yapılmalı?</summary><div class="ans"><p>Uygulama verilerinizi açamamış demektir. Verileriniz telefonunuzda duruyor. <strong>Uygulamayı silmeyin.</strong> Önce Yeniden Dene'ye dokunun. Düzelmezse ekrandaki hata kodunu bize yazın.</p></div></details>
+<details><summary>Telefonda yer kalmadıysa ne yapılmalı?</summary><div class="ans"><p>Ayarlar › Saklama Alanı ekranında hangi projenin ne kadar yer kapladığını görebilirsiniz. Yer açmak için bir şey silmeden önce yedek alın ya da projeyi ZIP olarak dışa aktarın.</p></div></details>
+<details><summary>“N dosya bulunamadı” ne anlama gelir?</summary><div class="ans"><p>Bir kaydın dosyası telefonunuzda ya da yedeğinizde bulunamamış demektir. Satıra dokunarak hangi dosyalar olduğunu görebilirsiniz. Diğer verileriniz etkilenmez.</p></div></details>
+
+</div>
+<footer><a href="privacy.html">Gizlilik Politikası</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Kullanım Koşulları</a><br>© 2026 Vistarchi</footer>
+</main>
+</body>
+</html>
